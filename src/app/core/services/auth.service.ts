@@ -14,7 +14,7 @@ export const currentUserSignal = signal<Usuario | null>(null);
 export class AuthService {
   private http = inject(HttpClient);
   private router = inject(Router);
-  private API = 'http://localhost:3000/api/auth';
+  private API = 'https://backend-biblioteca-w7k1.onrender.com/api/auth';
 
   login(email: string, password: string) {
     return this.http.post<{ token: string; usuario: Usuario }>(`${this.API}/login`, {

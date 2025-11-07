@@ -16,7 +16,7 @@ export interface Prestamo {
 @Injectable({ providedIn: 'root' })
 export class PrestamosService {
   private http = inject(HttpClient);
-  private API = 'http://localhost:3000/api/prestamos';
+  private API = 'https://backend-biblioteca-w7k1.onrender.com/api/prestamos';
 
   private getHeaders(): { headers: HttpHeaders } {
     const token = localStorage.getItem('token');
